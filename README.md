@@ -60,7 +60,7 @@ streamlit run main.py
 
 The app will open in your browser at `http://localhost:8501`
 
-## 📋 Available Restaurants
+## Available Restaurants
 
 The system includes 50 restaurants across Bangalore with:
 
@@ -71,7 +71,7 @@ The system includes 50 restaurants across Bangalore with:
 - **Ratings**: 3.8-4.8 stars
 - **Amenities**: Outdoor seating, valet parking, live music, etc.
 
-## 💬 How to Use
+## How to Use
 
 ### Restaurant Search Examples:
 - "Find Italian restaurants in Indiranagar for 4 people"
@@ -98,7 +98,7 @@ The AI agent can use 6 core tools:
 5. **cancel_reservation** - Cancel existing bookings
 6. **apply_discount** - Apply promotional codes
 
-## 🎯 Discount Codes
+## Discount Codes
 
 - `WELCOME10` - 10% off (Welcome discount)
 - `FIRST15` - 15% off (First time booking)
@@ -106,7 +106,7 @@ The AI agent can use 6 core tools:
 - `LOYALTY25` - 25% off (Loyalty reward)
 - `SPECIAL30` - 30% off (Special promotion)
 
-## 📊 Features Demonstration
+## Features Demonstration
 
 ### Natural Language Understanding
 The agent can understand:
@@ -128,7 +128,7 @@ The agent can understand:
 - Booking ID generation and tracking
 - Cancellation with date validation
 
-## 🔒 Security Features
+## Security Features
 
 - **Input Validation**: All user inputs are validated and sanitized
 - **Email Verification**: Proper email format validation
@@ -136,7 +136,7 @@ The agent can understand:
 - **Rate Limiting**: Built-in capacity limits prevent overbooking
 - **Error Handling**: Comprehensive error messages and recovery
 
-## 🧪 Testing Scenarios
+## Testing Scenarios
 
 ### Basic Flow:
 1. User: "Find Italian restaurants for 4 people in Indiranagar"
@@ -151,7 +151,7 @@ The agent can understand:
 - **Large Parties**: Checks restaurant capacity limits
 - **Unknown Restaurants**: Provides helpful error messages
 
-## 🔧 Development Notes
+## Development Notes
 
 ### No LangChain Implementation
 This system implements tool calling from scratch:
@@ -173,7 +173,7 @@ This system implements tool calling from scratch:
 - Quick action buttons for common tasks
 - Responsive layout for various screen sizes
 
-## 📈 Scalability Considerations
+## Scalability Considerations
 
 ### Current Limitations:
 - JSON storage (suitable for demo/small-scale)
@@ -186,29 +186,3 @@ This system implements tool calling from scratch:
 - Multi-user support with proper authentication
 - Load balancing for high traffic
 - SMS integration for confirmations
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## 📞 Support
-
-For issues or questions:
-- Check the help section in the app
-- Review the conversation examples above
-- Ensure your Claude API key is properly configured
-
-## 📄 License
-
-This project is for demonstration purposes. Please ensure compliance with:
-- Anthropic API terms of service
-- Local restaurant reservation regulations
-- Data privacy requirements
-
----
-
-**Built with ❤️ using Claude AI and Streamlit**
